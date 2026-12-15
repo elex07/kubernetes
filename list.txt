@@ -1,4 +1,3 @@
-networking/networkpolicies/allow_frontend_to_api.yaml|Create A NetworkPolicy allowing frontend pods to reach API pods
 openshift/routes/edge_tls_route.yaml|Create An OpenShift Route with edge TLS termination
 openshift/routes/reencrypt_route.yaml|Create An OpenShift Route with re-encrypt TLS to backend pods
 openshift/security/restricted_scc.yaml|Create A SecurityContextConstraints manifest restricting privileged containers
@@ -90,3 +89,4 @@ storage/pvc/dynamic_cephfs_pvc.yaml|Create A PersistentVolumeClaim requesting dy
 storage/pvc/ephemeral_scratch_pvc.yaml|Create an ephemeral scratch storage PersistentVolumeClaim for fast pod caching
 observability/monitors/prometheus_service_monitor.yaml|Create A Prometheus ServiceMonitor custom resource for scraping application metrics endpoints
 security/networkpolicies/allow_prometheus_scraping.yaml|Create a NetworkPolicy allowing Prometheus metrics scraping across namespaces
+storage/pv/local_nvme_pv.yaml|Create A PersistentVolume utilizing local NVMe storage with node affinity constraints
