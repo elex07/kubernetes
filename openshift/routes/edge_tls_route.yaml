@@ -1,0 +1,18 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: edge-secured-route
+  labels:
+    app: secure-app
+spec:
+  host: secure-app.apps.cluster.example.com
+  to:
+    kind: Service
+    name: secure-app-service
+    weight: 100
+  port:
+    targetPort: 8080
+  tls:
+    termination: edge
+    insecureEdgeTerminationPolicy: Redirect
+  wildcardPolicy: None
